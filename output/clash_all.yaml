@@ -5,19 +5,6 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-    type: vmess
-    server: 45.80.111.9
-    port: 2082
-    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: ip18.6929198.xyz
   - name: TG-@vvkj11 - undefinedms
     type: vmess
     server: 23.227.39.11
@@ -44,61 +31,22 @@ proxies:
       path: /HzuOihB6/
       headers:
         Host: 109.104.152.220
-  - name: 🇺🇸_美国 (3) - undefinedms
+  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
     type: vmess
-    server: 141.193.213.20
-    port: 8443
-    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: matrix.phonicsindia.mobi
-  - name: 🇯🇵_日本 - undefinedms
-    type: vmess
-    server: 168.138.43.75
-    port: 80
-    uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+    server: 45.80.111.9
+    port: 2082
+    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
     alterId: 0
     cipher: auto
     tls: false
     network: ws
     ws-opts:
-      path: /cctv13.m3u8
+      path: /github.com/Alvin9999
       headers:
-        Host: 168.138.43.75
-  - name: 🇺🇸_美国 (4) - undefinedms
+        Host: ip18.6929198.xyz
+  - name: 🇺🇸_美国 (19) - undefinedms
     type: vmess
-    server: 141.193.213.21
-    port: 8443
-    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: matrix.phonicsindia.mobi
-  - name: 🇮🇳_印度 - undefinedms
-    type: vmess
-    server: 152.67.8.205
-    port: 80
-    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 152.67.8.205
-  - name: 🇺🇸_美国 (5) - undefinedms
-    type: vmess
-    server: 169.197.141.159
+    server: 204.12.225.226
     port: 443
     uuid: ee716238-0808-4db5-a6be-145dab475114
     alterId: 0
@@ -109,9 +57,9 @@ proxies:
       path: /linkvws
       headers:
         Host: avgobeat.org
-  - name: 🇺🇸_美国 (6) - undefinedms
+  - name: 🇺🇸_美国 (30) - undefinedms
     type: vmess
-    server: avgobeat.org
+    server: 204.12.225.226
     port: 443
     uuid: ee716238-0808-4db5-a6be-145dab475114
     alterId: 0
@@ -122,137 +70,6 @@ proxies:
       path: /linkvws
       headers:
         Host: avgobeat.org
-  - name: 🇩🇪_德国 (3) - undefinedms
-    type: vmess
-    server: 172.104.240.130
-    port: 8080
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: 🇩🇪_德国 (5) - undefinedms
-    type: vmess
-    server: vlesse.fsonwon.tech
-    port: 443
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: 🇩🇪_德国 (10) - undefinedms
-    type: vmess
-    server: vlesse.fsonwon.tech
-    port: 8080
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: 🇬🇧_英国 (4) - undefinedms
-    type: vmess
-    server: uk01a.anyco.vip
-    port: 443
-    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /ccLS/fsldse_192.m3u8
-      headers:
-        Host: www.bing.com
-  - name: 🇩🇪_德国 (30) - undefinedms
-    type: vmess
-    server: 172.104.240.130
-    port: 443
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: 🇺🇸_美国 (12) - undefinedms
-    type: vmess
-    server: 172.245.106.236
-    port: 23567
-    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: tcp
-  - name: 🇺🇸_美国 (13) - undefinedms
-    type: vmess
-    server: 38.22.17.197
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪_德国 (9) - undefinedms
-    type: vmess
-    server: 91.107.169.224
-    port: 80
-    uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: httpupgrade
-  - name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: 🇺🇸_US_美国_IPV4 (7) - undefinedms
-    type: vmess
-    server: 104.18.42.163
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
-    type: vmess
-    server: 188.114.99.137
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
   - name: 🇺🇸_US_美国_1 - undefinedms
     type: vmess
     server: 104.26.0.206
@@ -721,30 +538,93 @@ proxies:
       path: github.com/Alvin9999
       headers:
         Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_IPV4 (2) - undefinedms
+    type: vmess
+    server: 172.66.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+    type: vmess
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+    type: vmess
+    server: 172.64.145.93
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+    type: vmess
+    server: 39.108.113.127
+    port: 10086
+    uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 39.108.113.127
+  - name: 🇺🇸_US_美国_IPV4 (7) - undefinedms
+    type: vmess
+    server: 104.18.42.163
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
+    type: vmess
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
+      - TG-@vvkj11 - undefinedms
+      - TG-@vvkj11 - undefinedms
       - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-      - TG-@vvkj11 - undefinedms
-      - TG-@vvkj11 - undefinedms
-      - 🇺🇸_美国 (3) - undefinedms
-      - 🇯🇵_日本 - undefinedms
-      - 🇺🇸_美国 (4) - undefinedms
-      - 🇮🇳_印度 - undefinedms
-      - 🇺🇸_美国 (5) - undefinedms
-      - 🇺🇸_美国 (6) - undefinedms
-      - 🇩🇪_德国 (3) - undefinedms
-      - 🇩🇪_德国 (5) - undefinedms
-      - 🇩🇪_德国 (10) - undefinedms
-      - 🇬🇧_英国 (4) - undefinedms
-      - 🇩🇪_德国 (30) - undefinedms
-      - 🇺🇸_美国 (12) - undefinedms
-      - 🇺🇸_美国 (13) - undefinedms
-      - 🇩🇪_德国 (9) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-      - 🇺🇸_US_美国_IPV4 (7) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
+      - 🇺🇸_美国 (19) - undefinedms
+      - 🇺🇸_美国 (30) - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
@@ -781,32 +661,23 @@ proxy-groups:
       - 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大 - undefinedms
       - 🇺🇸_US_美国_21 - undefinedms
       - 🇺🇸_US_美国_22 - undefinedms
+      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+      - 🇺🇸_US_美国_IPV4 (7) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: Proxy
     type: select
     proxies:
       - Auto Select
+      - TG-@vvkj11 - undefinedms
+      - TG-@vvkj11 - undefinedms
       - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-      - TG-@vvkj11 - undefinedms
-      - TG-@vvkj11 - undefinedms
-      - 🇺🇸_美国 (3) - undefinedms
-      - 🇯🇵_日本 - undefinedms
-      - 🇺🇸_美国 (4) - undefinedms
-      - 🇮🇳_印度 - undefinedms
-      - 🇺🇸_美国 (5) - undefinedms
-      - 🇺🇸_美国 (6) - undefinedms
-      - 🇩🇪_德国 (3) - undefinedms
-      - 🇩🇪_德国 (5) - undefinedms
-      - 🇩🇪_德国 (10) - undefinedms
-      - 🇬🇧_英国 (4) - undefinedms
-      - 🇩🇪_德国 (30) - undefinedms
-      - 🇺🇸_美国 (12) - undefinedms
-      - 🇺🇸_美国 (13) - undefinedms
-      - 🇩🇪_德国 (9) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-      - 🇺🇸_US_美国_IPV4 (7) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
+      - 🇺🇸_美国 (19) - undefinedms
+      - 🇺🇸_美国 (30) - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
@@ -843,5 +714,11 @@ proxy-groups:
       - 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大 - undefinedms
       - 🇺🇸_US_美国_21 - undefinedms
       - 🇺🇸_US_美国_22 - undefinedms
+      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+      - 🇺🇸_US_美国_IPV4 (7) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4 - undefinedms
 rules:
   - MATCH,Proxy
